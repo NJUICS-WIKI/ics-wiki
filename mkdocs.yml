@@ -78,6 +78,7 @@ nav:
       - LLM智能应用开发: Course/LLM_Intelligent_SD.md
       - 并行计算方法引论: Course/IntroductionToParallelComputing.md
       - 分布式网络: Course/DistributedNetwork.md
+      - 计算机网络协议开发: Course/NetworkProtocolDevelopment.md
 
 markdown_extensions:
   - admonition
